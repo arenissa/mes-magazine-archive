@@ -1,0 +1,2025 @@
+{
+  "origin": "https://mes-magazine-archive.aarenis95.chatgpt.site/",
+  "files": [
+    {
+      "path": "assets/issues/issue-1/01.webp",
+      "bytes": 309210,
+      "sha256": "0e56014b0d20b5c54a94d038790581bab47d04b70b4ab60ddb291ce50a8c3b6b"
+    },
+    {
+      "path": "assets/issues/issue-1/02.webp",
+      "bytes": 144338,
+      "sha256": "7d429b383a846731f123ca8a5ed345f29ca1e90be30b8deebfd7c538adc5a9db"
+    },
+    {
+      "path": "assets/issues/issue-1/03.webp",
+      "bytes": 356778,
+      "sha256": "4800e9dcf22e346aa0dd83418e095c434563856dd067d990ed7d32663fa858b9"
+    },
+    {
+      "path": "assets/issues/issue-1/04.webp",
+      "bytes": 249164,
+      "sha256": "8045d01af9a47ef4052ccf395df813e7b580ead52a2c940b9b98aef01dbc4a14"
+    },
+    {
+      "path": "assets/issues/issue-1/05.webp",
+      "bytes": 302090,
+      "sha256": "7a654214d8a3bf98adff5f93c556dfdc327c33e797f295a7ec0a994ee4d71121"
+    },
+    {
+      "path": "assets/issues/issue-1/06.webp",
+      "bytes": 323358,
+      "sha256": "ab9788a276ebdc8df142c9d66f44890ed158b259cb0a8a9cd76c8adaadcbe87d"
+    },
+    {
+      "path": "assets/issues/issue-1/07.webp",
+      "bytes": 409432,
+      "sha256": "155017c2709338ccc3afc5a462d604c7911dbb5f9420f58edc59d1f534fa274a"
+    },
+    {
+      "path": "assets/issues/issue-1/08.webp",
+      "bytes": 381916,
+      "sha256": "bdfa84c694a3b947f486f51f853ad78ef6060b7f829929b0866cab255df6b678"
+    },
+    {
+      "path": "assets/issues/issue-1/09.webp",
+      "bytes": 316066,
+      "sha256": "789148d9f4f73418523642505aa8ac5ba109ab9b6cd1f3b04e49dd6b4b261627"
+    },
+    {
+      "path": "assets/issues/issue-1/10.webp",
+      "bytes": 301832,
+      "sha256": "de0807a8b54e3168afaf7670e77b8d1f7db10cab41a7adc2cbf03b4e3e57d3a8"
+    },
+    {
+      "path": "assets/issues/issue-1/11.webp",
+      "bytes": 320524,
+      "sha256": "3bbce3a78f52141ed1b7eb6b16e4cebfccd7cc06fbd7824e85a577ad4f5c30f2"
+    },
+    {
+      "path": "assets/issues/issue-1/12.webp",
+      "bytes": 220854,
+      "sha256": "0349385154406b24885f20eeaf9e0be642943dae3c2851ec3078e45e255ad7e1"
+    },
+    {
+      "path": "assets/issues/issue-1/13.webp",
+      "bytes": 73518,
+      "sha256": "857fbaf9cfb2590babc745888b63bbc1f1f3eb187d8d9bfc18c11486ba1d56df"
+    },
+    {
+      "path": "assets/issues/issue-1/cover.webp",
+      "bytes": 56856,
+      "sha256": "61d01bbd8694f3e6295d4c55c99b4a8152a6108d38c2be67e298e2274035c7b2"
+    },
+    {
+      "path": "assets/issues/issue-12/01.webp",
+      "bytes": 224640,
+      "sha256": "f84036a705c67a39f35076ce7f1d9a238a20a3069fab9aff507c3127a33b4bc8"
+    },
+    {
+      "path": "assets/issues/issue-12/02.webp",
+      "bytes": 165876,
+      "sha256": "bd5e341d38a4e88fcfa76eea91ec758daf8839ad4f7f7a7aed7d410f81e13acf"
+    },
+    {
+      "path": "assets/issues/issue-12/03.webp",
+      "bytes": 289858,
+      "sha256": "d548e839e34f5c92bd62c6ad32bb326f03e49dc5d40cc5c874ea59a2271780e7"
+    },
+    {
+      "path": "assets/issues/issue-12/04.webp",
+      "bytes": 295600,
+      "sha256": "9421e0e991b76722d7d004636b1ed8ae6eba62332cc48cd8f7c901b2d28cc7e6"
+    },
+    {
+      "path": "assets/issues/issue-12/05.webp",
+      "bytes": 299290,
+      "sha256": "f460448f36eef2dcd1aac01f97eb530da01e3788f2ee94e153cb61cc3bd3dfa9"
+    },
+    {
+      "path": "assets/issues/issue-12/06.webp",
+      "bytes": 276694,
+      "sha256": "a62df2e056abfb740b8473ba377959e9562621fddc4c3139859fe8e69ea0183f"
+    },
+    {
+      "path": "assets/issues/issue-12/07.webp",
+      "bytes": 256742,
+      "sha256": "b6187ba68d826e2176c9b7d440cce210364238a23f66de3d566621893b4ab29e"
+    },
+    {
+      "path": "assets/issues/issue-12/08.webp",
+      "bytes": 340576,
+      "sha256": "0f6263d31215bc54fbc40dcb0784fd69804d3d73273caa5b4cbc34e9dde9b621"
+    },
+    {
+      "path": "assets/issues/issue-12/09.webp",
+      "bytes": 278250,
+      "sha256": "2dbe1c614a5ccd002ba0eeb5347f0952a4ef4e812cb2ce2106c309dc3a57faee"
+    },
+    {
+      "path": "assets/issues/issue-12/10.webp",
+      "bytes": 295140,
+      "sha256": "267574f863f6f62b0e0f7ed3641115d62b17281fdcda7c5fa314ab6b6a2ef2a4"
+    },
+    {
+      "path": "assets/issues/issue-12/11.webp",
+      "bytes": 359546,
+      "sha256": "f6b71bbb1cc1a5dbd0cdf0d64e169c8d6ddf7808c8c60fb4c500073887af34bd"
+    },
+    {
+      "path": "assets/issues/issue-12/12.webp",
+      "bytes": 379264,
+      "sha256": "a6a450b9a3714a467f105435b89df766ce577ead630f427a3a1d19c0ee9dc918"
+    },
+    {
+      "path": "assets/issues/issue-12/13.webp",
+      "bytes": 371334,
+      "sha256": "0d65e156f09e1c2f52d899c23f4f086613d3dd2b5313407927850ee7daf98f99"
+    },
+    {
+      "path": "assets/issues/issue-12/14.webp",
+      "bytes": 245514,
+      "sha256": "fa111e82bac0527eb3d41f57233840d8fe80c15bd6d38dfbe684c795483d2f72"
+    },
+    {
+      "path": "assets/issues/issue-12/15.webp",
+      "bytes": 333294,
+      "sha256": "d4e4e35ecbad25def444d5b4806dc123d5e03b2ea28eee0e0f3dcad8c83850ee"
+    },
+    {
+      "path": "assets/issues/issue-12/16.webp",
+      "bytes": 429132,
+      "sha256": "fb3dfafab80e641d52fc7496a2599ac1592a165144b6bae3da9c80141a291b03"
+    },
+    {
+      "path": "assets/issues/issue-12/17.webp",
+      "bytes": 371870,
+      "sha256": "76694d001994e9b8c9cb9fea239073c3879d409c97d3bba1edcd6999373e8eaa"
+    },
+    {
+      "path": "assets/issues/issue-12/18.webp",
+      "bytes": 413768,
+      "sha256": "aaf042bd0854e1128572197ba2f9f47c105c010da44079ec77fa8a70ec9bbdb6"
+    },
+    {
+      "path": "assets/issues/issue-12/19.webp",
+      "bytes": 339156,
+      "sha256": "14feb9fe43aec0860dc0e496cf5dbccb410e8c9287e799bfb9017f701f5b23ce"
+    },
+    {
+      "path": "assets/issues/issue-12/20.webp",
+      "bytes": 265482,
+      "sha256": "c6b6c2e6c19151c4a6705203e7cce13d8f0b59795a2f0bb980b45bb272755fff"
+    },
+    {
+      "path": "assets/issues/issue-12/21.webp",
+      "bytes": 272234,
+      "sha256": "b524bed531bfd392c79be8f2929f6ed86350c91a8a897410931ba9e3a412688b"
+    },
+    {
+      "path": "assets/issues/issue-12/22.webp",
+      "bytes": 405704,
+      "sha256": "5e6e268a0148a36316de10317cfcfeca842f3f7d503ffb4dd2327dc5fee28d8a"
+    },
+    {
+      "path": "assets/issues/issue-12/23.webp",
+      "bytes": 323550,
+      "sha256": "f6f911b8d3781dc34c4d8472d7a1deccfd663f0cbc8756df8a2f4908d01038d0"
+    },
+    {
+      "path": "assets/issues/issue-12/24.webp",
+      "bytes": 402298,
+      "sha256": "49f3d399cb88165b83cf094df336df09d88d5bf065b885be23f7ef918841920d"
+    },
+    {
+      "path": "assets/issues/issue-12/25.webp",
+      "bytes": 395550,
+      "sha256": "98b286cd0db60fd03e01212b33c2c9ac623ad85e28211592ee81f3e77f7adc9b"
+    },
+    {
+      "path": "assets/issues/issue-12/26.webp",
+      "bytes": 74438,
+      "sha256": "95c748d29c769a1264c93c1f4c0fcbcb1982a1011acc8773cee13d27e0f0ebe5"
+    },
+    {
+      "path": "assets/issues/issue-12/cover.webp",
+      "bytes": 51208,
+      "sha256": "37a86f84a661def055c3f6ac748824d9993d3be8b78e27e0d3fd6d526ad0808a"
+    },
+    {
+      "path": "assets/issues/issue-13/01.webp",
+      "bytes": 203670,
+      "sha256": "526ae7a2267a2898c56229d3d9266f2122b6171181f4ef6e317c3a6f5d1554aa"
+    },
+    {
+      "path": "assets/issues/issue-13/02.webp",
+      "bytes": 168760,
+      "sha256": "4f3d3c2ef48fd68b4822055e9465926dfebe5aca412056f097f5148da64332d2"
+    },
+    {
+      "path": "assets/issues/issue-13/03.webp",
+      "bytes": 410138,
+      "sha256": "28343f145570f9fc1f11e6be17b1ef004c29ca69272f53a71770199a815934ba"
+    },
+    {
+      "path": "assets/issues/issue-13/04.webp",
+      "bytes": 350854,
+      "sha256": "aa512f49d1354356688c9eb37230b9f530eb3e515b81b70dafa529ffb18737ba"
+    },
+    {
+      "path": "assets/issues/issue-13/05.webp",
+      "bytes": 326312,
+      "sha256": "8755f98b4c6844c422843bc556587b95266cc7b33b4ace68cbbb6d234cf8c79c"
+    },
+    {
+      "path": "assets/issues/issue-13/06.webp",
+      "bytes": 354498,
+      "sha256": "d22bd19dc764e78d5c3d8ca6c20bf1e1ec8bcbda5d943a239be4594f93e9a997"
+    },
+    {
+      "path": "assets/issues/issue-13/07.webp",
+      "bytes": 265906,
+      "sha256": "8f4f8245ba2b206dd3a0cdedd624ae718969c327cb4af2d62a9d7a5076ef0fcb"
+    },
+    {
+      "path": "assets/issues/issue-13/08.webp",
+      "bytes": 391174,
+      "sha256": "6ff2c0ca495c52a6e1be2027521777e4fca4ddecfb58cc924e42e12ea93ce701"
+    },
+    {
+      "path": "assets/issues/issue-13/09.webp",
+      "bytes": 436308,
+      "sha256": "e40f739e3ae65ca0c472537b3d71c30f00ce91ebdc79834b18fd08bb3783c989"
+    },
+    {
+      "path": "assets/issues/issue-13/10.webp",
+      "bytes": 410800,
+      "sha256": "070959e69b432f75a1c490a661187b8d9829413367e9eba5fb32ade9b7485bef"
+    },
+    {
+      "path": "assets/issues/issue-13/11.webp",
+      "bytes": 379044,
+      "sha256": "a57a6990f6a1788b95d5816ae8b438bd29dd666131a43dda5cf99d0b35b3dc80"
+    },
+    {
+      "path": "assets/issues/issue-13/12.webp",
+      "bytes": 276878,
+      "sha256": "837c03e3b8293aac79403cd2365ab99b0fcc75fa50d9db532725f93ce4cc1e3f"
+    },
+    {
+      "path": "assets/issues/issue-13/13.webp",
+      "bytes": 289530,
+      "sha256": "1b604b48341c3691e8905c3feebd10756b8d850b0005b64abdc70546a461f6f2"
+    },
+    {
+      "path": "assets/issues/issue-13/14.webp",
+      "bytes": 448454,
+      "sha256": "0ae52b807789e12f4fa5b8bbf19558c7d4217b65c39660c76b22f861bf20d25a"
+    },
+    {
+      "path": "assets/issues/issue-13/15.webp",
+      "bytes": 437614,
+      "sha256": "52551bdfe59aea2d0279831c7cb98101978fda73df5f5b6793e9c0454fcedd9e"
+    },
+    {
+      "path": "assets/issues/issue-13/16.webp",
+      "bytes": 335428,
+      "sha256": "74b5e09e4631bda2d9cc02b55110f176a3a3d98c78199813a4cb833a65e17057"
+    },
+    {
+      "path": "assets/issues/issue-13/17.webp",
+      "bytes": 368226,
+      "sha256": "292501d1fbd9c1c5eef6a3ffc20557010f8e5741bc21f7937b58893e886669b5"
+    },
+    {
+      "path": "assets/issues/issue-13/18.webp",
+      "bytes": 353714,
+      "sha256": "c26702be5243c0a45f3abffbe993dad023ee5399bbddf87114e80a3ddc26adce"
+    },
+    {
+      "path": "assets/issues/issue-13/19.webp",
+      "bytes": 402530,
+      "sha256": "152b073162d495aa9876f2df1a4c8b16c014908e700d1aadd8b1301917b37cae"
+    },
+    {
+      "path": "assets/issues/issue-13/20.webp",
+      "bytes": 469872,
+      "sha256": "3b1209c9fa074b1570a544ddb1b9927554faed97be26dec1981a80de24113077"
+    },
+    {
+      "path": "assets/issues/issue-13/21.webp",
+      "bytes": 357584,
+      "sha256": "97060777edcbb454b96752ff32206a414ce593a636fac3f4843b6530f6828023"
+    },
+    {
+      "path": "assets/issues/issue-13/22.webp",
+      "bytes": 457674,
+      "sha256": "a64f2b61c051d56aef7b574b9252e0f778923ba7ebb396ba70ccc33b4e89e613"
+    },
+    {
+      "path": "assets/issues/issue-13/23.webp",
+      "bytes": 432312,
+      "sha256": "e496b5755eb2702ef009190ec0f0bd972ca0eedc863a830a3fdc6066ebda5767"
+    },
+    {
+      "path": "assets/issues/issue-13/24.webp",
+      "bytes": 279590,
+      "sha256": "67ebfc46ad1bde90e8d12285c9d3f40b9929be13b6020c0c5cf3beabc5a3c827"
+    },
+    {
+      "path": "assets/issues/issue-13/25.webp",
+      "bytes": 190380,
+      "sha256": "628bf6ac0c0de28b81b35ac30c55bc83f20be028343d3a2925fa9502179bb43e"
+    },
+    {
+      "path": "assets/issues/issue-13/26.webp",
+      "bytes": 385096,
+      "sha256": "bac33c803b5d17a1bac6134f445378f58f93d87598e2f5c92e527f6257c1e696"
+    },
+    {
+      "path": "assets/issues/issue-13/27.webp",
+      "bytes": 353332,
+      "sha256": "0d0d299c03d8ddb4774555f54ee36b20d1cd1fbcd628e71ea77b73d9a46bc97f"
+    },
+    {
+      "path": "assets/issues/issue-13/28.webp",
+      "bytes": 263558,
+      "sha256": "b7ee9f284fcf265d59ff73a06f9b5f63c33e38a02398ff815ebffa13ca9c1f2c"
+    },
+    {
+      "path": "assets/issues/issue-13/29.webp",
+      "bytes": 362506,
+      "sha256": "58cf9ebdef3af99b239c0af9119a0275d1ff8b23043c6c920c44b049de80933a"
+    },
+    {
+      "path": "assets/issues/issue-13/30.webp",
+      "bytes": 352478,
+      "sha256": "05cafb3dcbad6535afeee2bfe5bf8214ab579ee315c3aa894b5d36039dc25248"
+    },
+    {
+      "path": "assets/issues/issue-13/31.webp",
+      "bytes": 308346,
+      "sha256": "203470320f6c8df1c7db08d4f1873a3ef7abf8dea8a770996849f804f2a695ce"
+    },
+    {
+      "path": "assets/issues/issue-13/32.webp",
+      "bytes": 388158,
+      "sha256": "340f871da16aff83923fc8d191b37acdbd35a17c47d37232eadf56664272314f"
+    },
+    {
+      "path": "assets/issues/issue-13/33.webp",
+      "bytes": 283082,
+      "sha256": "48cf290ee5e2bf2f1a6fd6f3e6290611b4e99b846bd82433a26f34e47c738af3"
+    },
+    {
+      "path": "assets/issues/issue-13/34.webp",
+      "bytes": 364264,
+      "sha256": "2393ab94de85d63ecab15ae8af4fb8a28789f3367e25ff9d3dbe526466cb06a4"
+    },
+    {
+      "path": "assets/issues/issue-13/35.webp",
+      "bytes": 110162,
+      "sha256": "3a8a37763fb40bf95fd2579c7d82eb3e416332b599f2c663e39e871fc617f171"
+    },
+    {
+      "path": "assets/issues/issue-13/36.webp",
+      "bytes": 212458,
+      "sha256": "ad545285ea804fef51a94c0db9789cfe9a5ad24a9d4082e2679f8f38008f08d7"
+    },
+    {
+      "path": "assets/issues/issue-13/37.webp",
+      "bytes": 304054,
+      "sha256": "23e68dbc61d55c0268300db303721bb9e81be8b9cc81b816460d2bbab87d879e"
+    },
+    {
+      "path": "assets/issues/issue-13/38.webp",
+      "bytes": 523076,
+      "sha256": "09fbec10ed62ea962acbb432f17d18cbc873b063b3627e7b384eb10e53dd6290"
+    },
+    {
+      "path": "assets/issues/issue-13/39.webp",
+      "bytes": 318786,
+      "sha256": "aba6c5dade35ec91d999f1968ab620f10053d1675643b7ca1d38578c44b94032"
+    },
+    {
+      "path": "assets/issues/issue-13/40.webp",
+      "bytes": 373094,
+      "sha256": "833ca07c83eb085581038eafe27d0e3a84f3fcaec950d3d149b7841dac54a2b2"
+    },
+    {
+      "path": "assets/issues/issue-13/41.webp",
+      "bytes": 296242,
+      "sha256": "d3274768bb25c8cc2f273599cf474d824adde95103e27919f671eb54d83294ba"
+    },
+    {
+      "path": "assets/issues/issue-13/42.webp",
+      "bytes": 280492,
+      "sha256": "b49984fdaf5918fb78b4c45f1bd17ffef10dae79f93965ae9710d2dc8ae17abd"
+    },
+    {
+      "path": "assets/issues/issue-13/43.webp",
+      "bytes": 260924,
+      "sha256": "ba6bf8b775c2a32e1a960b2acfb7e6e4d7598948479404b2478185d37431494f"
+    },
+    {
+      "path": "assets/issues/issue-13/44.webp",
+      "bytes": 132382,
+      "sha256": "d965e99e663e23d52f71c953541e5605563eed76b9df6b07004d44cb4d31a52b"
+    },
+    {
+      "path": "assets/issues/issue-13/cover.webp",
+      "bytes": 38614,
+      "sha256": "20560df557ba212675b858f94cf06a5e2498851c7689c2f58a08f94612ccd701"
+    },
+    {
+      "path": "assets/issues/issue-14/01.webp",
+      "bytes": 244606,
+      "sha256": "dc37058cad116451423667457b54e31e3360a565a5adb6a49867e08add10ff47"
+    },
+    {
+      "path": "assets/issues/issue-14/02.webp",
+      "bytes": 163296,
+      "sha256": "000e8bdda5695234548021dfe5e17aca3e208737584194bb80ba09d64cb83516"
+    },
+    {
+      "path": "assets/issues/issue-14/03.webp",
+      "bytes": 240208,
+      "sha256": "53903087765deb12f03a12c22f9de452c5bffb233861ef900facf2967b5a7d77"
+    },
+    {
+      "path": "assets/issues/issue-14/04.webp",
+      "bytes": 450844,
+      "sha256": "4a6ae39b06ba18ec1c2d8044be08474a6ea99bf9b480e2689b843d7fc0ec52e1"
+    },
+    {
+      "path": "assets/issues/issue-14/05.webp",
+      "bytes": 422790,
+      "sha256": "df1159b522ed58032daf85f91f311f2aa8923965921373412461f67c3b29f2d1"
+    },
+    {
+      "path": "assets/issues/issue-14/06.webp",
+      "bytes": 348746,
+      "sha256": "bcbd9b2f02cf2a6a8c53d348df0de4f5572d2a5b5c3fe0b93cf7d428f3b88e1c"
+    },
+    {
+      "path": "assets/issues/issue-14/07.webp",
+      "bytes": 465924,
+      "sha256": "8315c9b7c529f4dbbd8fc47aea9fa7940473f03fdcb8ebf5f6f4a581f7b14344"
+    },
+    {
+      "path": "assets/issues/issue-14/08.webp",
+      "bytes": 314014,
+      "sha256": "69406d383614625852e2890079800e4294aed146ae4a88d7032b13570c45f547"
+    },
+    {
+      "path": "assets/issues/issue-14/09.webp",
+      "bytes": 275460,
+      "sha256": "b525897c71a3243f9563ba29a538c317728f3f16c19593be0cc540ae1e1ff9f1"
+    },
+    {
+      "path": "assets/issues/issue-14/10.webp",
+      "bytes": 349766,
+      "sha256": "a9d6f48d43fc9c896cfeebd3435b88636a7016e4d7b74f22bdf2b66caa375e4e"
+    },
+    {
+      "path": "assets/issues/issue-14/11.webp",
+      "bytes": 402320,
+      "sha256": "5b0c996b6a02c4d9a7e73287d9dba5f5f9b1f7ca70af4537b8e7ca52df49437c"
+    },
+    {
+      "path": "assets/issues/issue-14/12.webp",
+      "bytes": 254840,
+      "sha256": "c02cdf6a0153003f3a4587e3075efbf0999c0d54b9a4b898b29f7716b470207e"
+    },
+    {
+      "path": "assets/issues/issue-14/13.webp",
+      "bytes": 285234,
+      "sha256": "ceb896fc598e02bdf092316a8b4807561c89ee9b2f404e94cf3c4396bc1a6371"
+    },
+    {
+      "path": "assets/issues/issue-14/14.webp",
+      "bytes": 78098,
+      "sha256": "a1084e6421a5a186e854923c9b0e1a7dd13d69d00e51af9310af4dff053e11a4"
+    },
+    {
+      "path": "assets/issues/issue-14/cover.webp",
+      "bytes": 45436,
+      "sha256": "57f362abc798712170f836b3bf0b1dc6093d012bf5ce9621866eb7866c480467"
+    },
+    {
+      "path": "assets/issues/issue-15/01.webp",
+      "bytes": 211698,
+      "sha256": "3ab374ca94cd1a4ef4fc2d3f333783cfcd112ffd22072a778b6c40584f8eba84"
+    },
+    {
+      "path": "assets/issues/issue-15/02.webp",
+      "bytes": 271712,
+      "sha256": "ad4b7182c13a140e028ccd9c437a29cf5f7d65154b78a8399e6128268154b8d5"
+    },
+    {
+      "path": "assets/issues/issue-15/03.webp",
+      "bytes": 342186,
+      "sha256": "b4f01b021b5445d301719f24d7ee8a46481acac32f2d73ebe0537928931da5b9"
+    },
+    {
+      "path": "assets/issues/issue-15/04.webp",
+      "bytes": 253264,
+      "sha256": "4a8ffafec21a783e8612e09780375d5906db39661c6a4d3668958733eead88ff"
+    },
+    {
+      "path": "assets/issues/issue-15/05.webp",
+      "bytes": 194412,
+      "sha256": "450de2e7f47d0ba116acad58df0f35a73b86ea887010c97083beca4b9ac4e4b9"
+    },
+    {
+      "path": "assets/issues/issue-15/06.webp",
+      "bytes": 395552,
+      "sha256": "08513b03c25b514e2d3afc3b464a8724d7fa93e7d3ec416fb77de8c9edb7c647"
+    },
+    {
+      "path": "assets/issues/issue-15/07.webp",
+      "bytes": 364720,
+      "sha256": "769e54e14cad7f6b4b5a07b5c014f5bf7330c69597866a9fafc0683bcdf59f52"
+    },
+    {
+      "path": "assets/issues/issue-15/08.webp",
+      "bytes": 312816,
+      "sha256": "4a883f8be20cd131146d600b82f33e271311b1c4173b951e7099f40497835ae8"
+    },
+    {
+      "path": "assets/issues/issue-15/09.webp",
+      "bytes": 376050,
+      "sha256": "5b2512e225ab1d821bd53839411b4e36cb154084cbfda61cb0d2d454389b6d82"
+    },
+    {
+      "path": "assets/issues/issue-15/10.webp",
+      "bytes": 284768,
+      "sha256": "e2bbbc6f51e6d5e73c91f7d3b41efb447fd575506b424d2b8127d551d4a2c6d3"
+    },
+    {
+      "path": "assets/issues/issue-15/11.webp",
+      "bytes": 310632,
+      "sha256": "26f31637862ecc1bddf24797c9b4afa80c620bc96ce46be0a87b5c661180060e"
+    },
+    {
+      "path": "assets/issues/issue-15/12.webp",
+      "bytes": 422032,
+      "sha256": "03b27189c48e16caa96b07ddee63914591e160c85f79e19785154d6e11417b11"
+    },
+    {
+      "path": "assets/issues/issue-15/13.webp",
+      "bytes": 312976,
+      "sha256": "f873ed97a32243701d2f91ffe29001d564f592e1b257b8112adc0c2dd12034ae"
+    },
+    {
+      "path": "assets/issues/issue-15/14.webp",
+      "bytes": 336196,
+      "sha256": "ed3d47d1c00aec4a236e0bcf94c032cebf615aaf59297cfbe272ddcdafbf39ab"
+    },
+    {
+      "path": "assets/issues/issue-15/15.webp",
+      "bytes": 282910,
+      "sha256": "7dc2f7628b051635a57275b4f431a431a96ca267ffd8f1891d893c94268bd7ac"
+    },
+    {
+      "path": "assets/issues/issue-15/16.webp",
+      "bytes": 365014,
+      "sha256": "ad10235d5c5c557cbd9903d51f961a2f5f6a96a4447deea632b4fa0abbdeb62c"
+    },
+    {
+      "path": "assets/issues/issue-15/17.webp",
+      "bytes": 445912,
+      "sha256": "58a14a2d4bc158ba9199628812ccbd700ee7a0006e860e8f4c3b3ea59324ba32"
+    },
+    {
+      "path": "assets/issues/issue-15/18.webp",
+      "bytes": 79666,
+      "sha256": "96784b3bdbed9712c8c36156b2630e95f7e0e90b882d6a8b426a2a94372a84ea"
+    },
+    {
+      "path": "assets/issues/issue-15/cover.webp",
+      "bytes": 36400,
+      "sha256": "bd21031736aea44f1ea31885a000010659c8f2e2129e3fde5073e0fce0ad0f1a"
+    },
+    {
+      "path": "assets/issues/issue-16/01.webp",
+      "bytes": 220984,
+      "sha256": "0d63eed912f5d66181f37cb9ba8e0252e11992ee117b694f238ddce51dc25759"
+    },
+    {
+      "path": "assets/issues/issue-16/02.webp",
+      "bytes": 304716,
+      "sha256": "404b7f23fc29001de6a7d365ef5f0846d2d7fee962976a6d4bea0e914f699b1a"
+    },
+    {
+      "path": "assets/issues/issue-16/03.webp",
+      "bytes": 328494,
+      "sha256": "47fd16acf67a499893355ee6d87e2703c05ce4641bf2e41c084df07d6a6b2ef1"
+    },
+    {
+      "path": "assets/issues/issue-16/04.webp",
+      "bytes": 310190,
+      "sha256": "9f5771617a2d68222cf5967deb9e6c5d614cb2b66005d5e473507e91f6f93563"
+    },
+    {
+      "path": "assets/issues/issue-16/05.webp",
+      "bytes": 261718,
+      "sha256": "678b05e29b71d4f9b6377b448aea2f5908ec00055390a27c608811b7a672bfc7"
+    },
+    {
+      "path": "assets/issues/issue-16/06.webp",
+      "bytes": 328528,
+      "sha256": "8703b1aa3e4f99c6ace8a4c9b3ac7f7043908b6d0fbdcafbcc8eae74dbacf1a9"
+    },
+    {
+      "path": "assets/issues/issue-16/07.webp",
+      "bytes": 322900,
+      "sha256": "756276a19fdf565dbb1a75c324fdf4cbd73187c31f4c85f53011326088e9239c"
+    },
+    {
+      "path": "assets/issues/issue-16/08.webp",
+      "bytes": 274370,
+      "sha256": "06e2420e927819fb8aefdfb690e4bd1e372851dd5f5e3545336294976781bd78"
+    },
+    {
+      "path": "assets/issues/issue-16/09.webp",
+      "bytes": 399690,
+      "sha256": "f3c0dfb12b020b81abb8b6ae931039629a4cd7d51d0c1f91971ce5197d44d6e7"
+    },
+    {
+      "path": "assets/issues/issue-16/10.webp",
+      "bytes": 418060,
+      "sha256": "c6333b710dc900ae305b44c19cbfcb0bf850934afa49022f374b34ff8f6d36dd"
+    },
+    {
+      "path": "assets/issues/issue-16/11.webp",
+      "bytes": 250418,
+      "sha256": "5a41585c5c58d40c9e3cae0dc9a418be14163ed76245874a220a1a4eb1b3b046"
+    },
+    {
+      "path": "assets/issues/issue-16/12.webp",
+      "bytes": 432498,
+      "sha256": "807e8325e8bdbf7c4f63821cd9d35b0a88f4067092b4a20f2be30623fda4d702"
+    },
+    {
+      "path": "assets/issues/issue-16/13.webp",
+      "bytes": 314396,
+      "sha256": "70fb55c9c01c71767c26c76b381604f74674be012b287c20455f4fc8f716597c"
+    },
+    {
+      "path": "assets/issues/issue-16/14.webp",
+      "bytes": 348550,
+      "sha256": "ec2085f4d8a2e61f23c8f1bef0e26627d8b162f4070b9e5622667da1ecddcac4"
+    },
+    {
+      "path": "assets/issues/issue-16/15.webp",
+      "bytes": 398548,
+      "sha256": "fc40b285f473cb6a8648ba789cc9aff8c3198388541c821fccb20d01cebe32de"
+    },
+    {
+      "path": "assets/issues/issue-16/16.webp",
+      "bytes": 430564,
+      "sha256": "c675dbf56c7bf51ecd06c9e4dc184c3ddddf9300089c37ad5f3c709865b929f1"
+    },
+    {
+      "path": "assets/issues/issue-16/17.webp",
+      "bytes": 355316,
+      "sha256": "82d83254718aaeb31afcc33bf17708d690e4c42574f1b620c47840feb5d49f2e"
+    },
+    {
+      "path": "assets/issues/issue-16/18.webp",
+      "bytes": 406552,
+      "sha256": "f2fa78f803fe51fcb94083ef96cccafad9a9091f4f44d7deaaa0332e896008f7"
+    },
+    {
+      "path": "assets/issues/issue-16/19.webp",
+      "bytes": 339130,
+      "sha256": "654f4de890cea01b3ee1f2ea29df091b03f89ad913730388e0dab1f808426f93"
+    },
+    {
+      "path": "assets/issues/issue-16/20.webp",
+      "bytes": 78814,
+      "sha256": "1d4acfb5624ba6edc80fdb48d94eac9bd9e3e19a75e94eb28fe385ba8fba93a0"
+    },
+    {
+      "path": "assets/issues/issue-16/cover.webp",
+      "bytes": 50848,
+      "sha256": "9b7d7819c9610ef3be0a238d3c96b12e1df482002828714ba25be2272164aefe"
+    },
+    {
+      "path": "assets/issues/issue-17/cover.webp",
+      "bytes": 42818,
+      "sha256": "2040a8b5be8d5342646f0d1d648caaffdc5d95c488ad63ac7aeb80d3f5b49cda"
+    },
+    {
+      "path": "assets/issues/issue-17/original-01.part",
+      "bytes": 20971520,
+      "sha256": "7eef69a45fcbde8dc97cbe03d63a45787669c902922d4165ad0aa9155a2cc648"
+    },
+    {
+      "path": "assets/issues/issue-17/original-02.part",
+      "bytes": 20971520,
+      "sha256": "44846729659ae9f338a72942cab9d551e671f37393cd33f1e0926d3014ba5c8e"
+    },
+    {
+      "path": "assets/issues/issue-17/original-03.part",
+      "bytes": 20971520,
+      "sha256": "60c472b3198921e9f3354f597af9d5851251ca64bce81ace0d548d1bd325ab4d"
+    },
+    {
+      "path": "assets/issues/issue-17/original-04.part",
+      "bytes": 20971520,
+      "sha256": "f83a6f1d2844dbdbff09759c552540382184862b59ec5eeb0d81442d0e589518"
+    },
+    {
+      "path": "assets/issues/issue-17/original-05.part",
+      "bytes": 20971520,
+      "sha256": "ca0cd9d4cdfc3f2cdfe2872006f8cce86e12c91e9a0472413d384d6649962918"
+    },
+    {
+      "path": "assets/issues/issue-17/original-06.part",
+      "bytes": 20971520,
+      "sha256": "080bdf5b0a437ef0101cef6a4381b0e6fad61676f7a737c650ba2e7486389280"
+    },
+    {
+      "path": "assets/issues/issue-17/original-07.part",
+      "bytes": 5769881,
+      "sha256": "3253349908fd46d03a3391ab18d47fd616443c7f0a6b84594957a907af537e0c"
+    },
+    {
+      "path": "assets/issues/issue-18/01.webp",
+      "bytes": 255510,
+      "sha256": "5323645efe907e764cf203c75f5d6b892c0e8b7d09c250af3484de3e232efcc5"
+    },
+    {
+      "path": "assets/issues/issue-18/02.webp",
+      "bytes": 103570,
+      "sha256": "5094521a3ac9cdd964f8af3c849a0449ac9fd20f12a0e44b5c85f2d2d3b57ca4"
+    },
+    {
+      "path": "assets/issues/issue-18/03.webp",
+      "bytes": 348984,
+      "sha256": "af8b7f4ca7d7c41177e865241a1037d802bd44509f6f7ab0b50efc3c13a28dbf"
+    },
+    {
+      "path": "assets/issues/issue-18/04.webp",
+      "bytes": 370364,
+      "sha256": "a02ee8aee2d65b2de6fba1f5bd8df2ed7c5ad4f7403b2a59a704b31dc17b8a2c"
+    },
+    {
+      "path": "assets/issues/issue-18/05.webp",
+      "bytes": 444994,
+      "sha256": "8ae8a6d2c61a42827a3784f515b4c102ed510b45535a084cafd1b600a92d8c7c"
+    },
+    {
+      "path": "assets/issues/issue-18/06.webp",
+      "bytes": 329252,
+      "sha256": "36f7c6a9fe77f7d8387b6bedefcf4e012ca32ded1bca4e4474eb0556e96d1ea2"
+    },
+    {
+      "path": "assets/issues/issue-18/07.webp",
+      "bytes": 401954,
+      "sha256": "06374bf7b7398282485341c4d8ca04e594e97675feb6f3a1484ea5822f1db8b8"
+    },
+    {
+      "path": "assets/issues/issue-18/08.webp",
+      "bytes": 376266,
+      "sha256": "2c3ae345a493fdb7ea70a9a9ce4326c21120a9c8b6cd3622ed7b588ec84e0b99"
+    },
+    {
+      "path": "assets/issues/issue-18/09.webp",
+      "bytes": 362874,
+      "sha256": "eec359d1d4c76a553b19fe9a1d1143a08c8198a33fc5323f52103a1d069590eb"
+    },
+    {
+      "path": "assets/issues/issue-18/10.webp",
+      "bytes": 305534,
+      "sha256": "801588b62ad83aae8204aa643ae2dc2aff621b04917bcbf7506decadd0d09466"
+    },
+    {
+      "path": "assets/issues/issue-18/11.webp",
+      "bytes": 351832,
+      "sha256": "94383072a94f1bf3f95c1fb02acaed6e450fad13dd2a7ddbf4ff22c2ea9ac5f3"
+    },
+    {
+      "path": "assets/issues/issue-18/12.webp",
+      "bytes": 386916,
+      "sha256": "ef892da6b297a26a129dfc42929cf544d35122e358f5dabce458e4b7330c9cc8"
+    },
+    {
+      "path": "assets/issues/issue-18/13.webp",
+      "bytes": 320584,
+      "sha256": "2ca14548814c3dbe52c49f0f6820db86a7028bf338849646ada5c62f5d35985a"
+    },
+    {
+      "path": "assets/issues/issue-18/14.webp",
+      "bytes": 439224,
+      "sha256": "b12fdc24e2440b2a15616376a38e7fc3b61f02c1fd97270572966b0d0157ec99"
+    },
+    {
+      "path": "assets/issues/issue-18/15.webp",
+      "bytes": 280386,
+      "sha256": "bda0080ca29d2539beae6e6aad2455ee16344ccd268b0d561a98b43d8eda31e3"
+    },
+    {
+      "path": "assets/issues/issue-18/16.webp",
+      "bytes": 176784,
+      "sha256": "cb643a9561c6016044302cac5ab9724aabcde0f3b17a609b86d0ebb9111db513"
+    },
+    {
+      "path": "assets/issues/issue-18/17.webp",
+      "bytes": 308796,
+      "sha256": "b2ef96d69051a20c3b5ee6a9bf240440066aaa5f1e2e5c5b674bd0ad719bc400"
+    },
+    {
+      "path": "assets/issues/issue-18/18.webp",
+      "bytes": 210148,
+      "sha256": "4c3853360208b5e9efca77c9d55357ee717373446e4cd2ae42a0402328421fd6"
+    },
+    {
+      "path": "assets/issues/issue-18/19.webp",
+      "bytes": 123012,
+      "sha256": "5f208ce59341e4678e41bdf9ec3ee358554fb091c8178ef7def9eb763262895a"
+    },
+    {
+      "path": "assets/issues/issue-18/20.webp",
+      "bytes": 233146,
+      "sha256": "d5532a9adeb8815c28b682be93694eb63d7d45ef9afa569488052926f06806a4"
+    },
+    {
+      "path": "assets/issues/issue-18/21.webp",
+      "bytes": 376254,
+      "sha256": "84d763e51f8897a6f11fb03aa5e29ee0b7a9cb709f8ef9ee1f55ba2736eb92bc"
+    },
+    {
+      "path": "assets/issues/issue-18/22.webp",
+      "bytes": 240278,
+      "sha256": "531c0deac5eea7e68c841157d251b0e67b640829ed2f129cd969ce951dc0d7e3"
+    },
+    {
+      "path": "assets/issues/issue-18/23.webp",
+      "bytes": 98206,
+      "sha256": "d47a673b718c43262d61f0b320ac2ee5d58b80eb2fbf8d005cd299f6b9966d04"
+    },
+    {
+      "path": "assets/issues/issue-18/24.webp",
+      "bytes": 199548,
+      "sha256": "bdcdb847cda7569a624917529a3e9d037310084764fb19bccb6a94b554d59c5c"
+    },
+    {
+      "path": "assets/issues/issue-18/25.webp",
+      "bytes": 195200,
+      "sha256": "f59474da241cff2b02aaabb0a7ba488f046902597583f6b5d2bbb27018a0cd49"
+    },
+    {
+      "path": "assets/issues/issue-18/cover.webp",
+      "bytes": 52138,
+      "sha256": "005ef407667cbfc24338b987b406cddccb4a814f9ed21b5f2e33f8b11f61d5fc"
+    },
+    {
+      "path": "assets/issues/issue-19-a/01.webp",
+      "bytes": 323192,
+      "sha256": "9168c333fae0549fb4cd8ea5d78bce270b8ce3e9b4600e2fc62c29f960c7435b"
+    },
+    {
+      "path": "assets/issues/issue-19-a/02.webp",
+      "bytes": 284010,
+      "sha256": "4bdf6d992ab5835a0b500f5ef39d03e2629c3251906edfe8e2cb61da60914770"
+    },
+    {
+      "path": "assets/issues/issue-19-a/03.webp",
+      "bytes": 402138,
+      "sha256": "7c65fa7af78367252122523ce6b9645362820f2720542b22562dc1ca1667f0ab"
+    },
+    {
+      "path": "assets/issues/issue-19-a/04.webp",
+      "bytes": 772536,
+      "sha256": "33a0d9dc6017d048de64e4a08e4f6a089b05b636e20cd0e819b66b9e0dfa5fa2"
+    },
+    {
+      "path": "assets/issues/issue-19-a/05.webp",
+      "bytes": 873796,
+      "sha256": "cc6013e3a500390c8da459a7fd3d30740f77c1b53c400b66237632eb67fd9420"
+    },
+    {
+      "path": "assets/issues/issue-19-a/06.webp",
+      "bytes": 418630,
+      "sha256": "bec155c3a2e53a8169d262c0cf4e1122ca4d8ca2627d98f414b0bd24c04d81da"
+    },
+    {
+      "path": "assets/issues/issue-19-a/07.webp",
+      "bytes": 399754,
+      "sha256": "01d0276d14a20180fc5dd7e12e9c52249a8b78ec7b28362b1651a32b6a6976d6"
+    },
+    {
+      "path": "assets/issues/issue-19-a/08.webp",
+      "bytes": 365424,
+      "sha256": "bf283d67ac733ae0acbc22c1c7b0fe4869703b80ea59230765cb085e873f641a"
+    },
+    {
+      "path": "assets/issues/issue-19-a/09.webp",
+      "bytes": 422678,
+      "sha256": "5cd8a853ab580c097f743ed553a9299348f0c2c031343761299a5d9ff31c0357"
+    },
+    {
+      "path": "assets/issues/issue-19-a/10.webp",
+      "bytes": 425672,
+      "sha256": "098db564ed1a16e161ca1095bde17a1b149f3f4c9dcf431799f097f950e93e64"
+    },
+    {
+      "path": "assets/issues/issue-19-a/11.webp",
+      "bytes": 445794,
+      "sha256": "f998eaef94d78ca4b9d1ef94a43e6ed29a3b6d8ff6134b12e53db68e24839f96"
+    },
+    {
+      "path": "assets/issues/issue-19-a/12.webp",
+      "bytes": 345892,
+      "sha256": "49692ab81c776484c8278c60d8eea556dc588a72a0b11fecb542ec8fe1260988"
+    },
+    {
+      "path": "assets/issues/issue-19-a/13.webp",
+      "bytes": 324422,
+      "sha256": "661cc44867bf1840304cd7fda26e486e6b4ebc72c13b385c0701e6f82f0430aa"
+    },
+    {
+      "path": "assets/issues/issue-19-a/14.webp",
+      "bytes": 424482,
+      "sha256": "7ef42e31a8342c7ae6257535c251a4b4ffd3d9d4f8c4abed5c72f8fc61d78326"
+    },
+    {
+      "path": "assets/issues/issue-19-a/15.webp",
+      "bytes": 454028,
+      "sha256": "6065e1ecdbcf9b3fbf00ac548fb3cd618356f90f2553a2b72b890c74a29665f8"
+    },
+    {
+      "path": "assets/issues/issue-19-a/16.webp",
+      "bytes": 384064,
+      "sha256": "9f8a35da2e3bec59d53a546341c825cd6fc863c73d66a271f5e7c6f08e9a3d7a"
+    },
+    {
+      "path": "assets/issues/issue-19-a/17.webp",
+      "bytes": 401810,
+      "sha256": "7af854bee4ef005ef5fa234c7f4b7400f00539887e4f56bf5bbc2367d2492ba4"
+    },
+    {
+      "path": "assets/issues/issue-19-a/18.webp",
+      "bytes": 379680,
+      "sha256": "5c2ca17c458dd3ed822fcf2f9a35004043eff4d74616494a20c0a689851be5e2"
+    },
+    {
+      "path": "assets/issues/issue-19-a/19.webp",
+      "bytes": 417218,
+      "sha256": "055e1cbf0b552f14325a8e526760a05e0e47bedb6da86e5e5af53e47c7410309"
+    },
+    {
+      "path": "assets/issues/issue-19-a/20.webp",
+      "bytes": 461970,
+      "sha256": "d29ca92812e7538a775f08003e24e94e2e44bf46e4071ca1ab5bf39b5531d74c"
+    },
+    {
+      "path": "assets/issues/issue-19-a/21.webp",
+      "bytes": 342836,
+      "sha256": "d1dc0dcca20492460877fa7e16c28823bcfb35ad6d0a0d8ec5f113b66afdf7f5"
+    },
+    {
+      "path": "assets/issues/issue-19-a/22.webp",
+      "bytes": 414512,
+      "sha256": "0339981998b17a57fe35533d1578c2baf27477e8c9703c5e5df3c0016c81265d"
+    },
+    {
+      "path": "assets/issues/issue-19-a/23.webp",
+      "bytes": 454576,
+      "sha256": "ca9f715d56cbf80fe5ac9ebccbdb36a46edc8d749a17adc7560b4f436f2d9272"
+    },
+    {
+      "path": "assets/issues/issue-19-a/24.webp",
+      "bytes": 242120,
+      "sha256": "8d285464485d0af4d75a16a2e104621f198f30e9dbaf8504570c5a24006aee5e"
+    },
+    {
+      "path": "assets/issues/issue-19-a/cover.webp",
+      "bytes": 63274,
+      "sha256": "03942ecae568515489d80e7731d441cd36fc6df6410ce0be2ca936cb50cbdc80"
+    },
+    {
+      "path": "assets/issues/issue-19-b/01.webp",
+      "bytes": 321886,
+      "sha256": "b311f36dee4a313d25e2decfe1466a5881dd79645ce8404cc158c32956c617cc"
+    },
+    {
+      "path": "assets/issues/issue-19-b/02.webp",
+      "bytes": 351488,
+      "sha256": "95588cfd2c9359f086d58cb9e70d9f1d31d4f23b5a6aaf0283f9c62ba716066c"
+    },
+    {
+      "path": "assets/issues/issue-19-b/03.webp",
+      "bytes": 451786,
+      "sha256": "fd7ad91e37611f20005acd1dea6622768c36c002fad4bd1a26d252e61364d3c9"
+    },
+    {
+      "path": "assets/issues/issue-19-b/04.webp",
+      "bytes": 419420,
+      "sha256": "25af74864655039936a06b563a0f4db049e854a19e9acd9fd5e403466893bc1c"
+    },
+    {
+      "path": "assets/issues/issue-19-b/05.webp",
+      "bytes": 401254,
+      "sha256": "261d60c874ba2419c69f4adc4a9e9aaaa4b1c61b3ae1529c17202d7d46bfcd5a"
+    },
+    {
+      "path": "assets/issues/issue-19-b/06.webp",
+      "bytes": 419588,
+      "sha256": "233e1a99d8005eee13d1c1ae9939f0c53c8395f2d2b25e394c6c1e52919b2825"
+    },
+    {
+      "path": "assets/issues/issue-19-b/07.webp",
+      "bytes": 399846,
+      "sha256": "effa592e48fe768d0c3c925743c3811a4fcee050d873f2dddefad186a2357052"
+    },
+    {
+      "path": "assets/issues/issue-19-b/08.webp",
+      "bytes": 365424,
+      "sha256": "bf283d67ac733ae0acbc22c1c7b0fe4869703b80ea59230765cb085e873f641a"
+    },
+    {
+      "path": "assets/issues/issue-19-b/09.webp",
+      "bytes": 422678,
+      "sha256": "5cd8a853ab580c097f743ed553a9299348f0c2c031343761299a5d9ff31c0357"
+    },
+    {
+      "path": "assets/issues/issue-19-b/10.webp",
+      "bytes": 425582,
+      "sha256": "c002619b3d257a70b625e3124bcba96a8e4cf106f7833fe0f725289cfdac9769"
+    },
+    {
+      "path": "assets/issues/issue-19-b/11.webp",
+      "bytes": 436604,
+      "sha256": "3265275cca2f422e7bab79056c1d61675b0a7bfbbda2fa0ed188229bf2d27d23"
+    },
+    {
+      "path": "assets/issues/issue-19-b/12.webp",
+      "bytes": 351490,
+      "sha256": "5675e9cfb0e14d76b5db751133353ebdd1fc85e634a579ce33b026113ba9f1a9"
+    },
+    {
+      "path": "assets/issues/issue-19-b/13.webp",
+      "bytes": 324422,
+      "sha256": "661cc44867bf1840304cd7fda26e486e6b4ebc72c13b385c0701e6f82f0430aa"
+    },
+    {
+      "path": "assets/issues/issue-19-b/14.webp",
+      "bytes": 426822,
+      "sha256": "61ebffc9de5713730ce6bfc685233e0b723d0fd2759586a7bf0faf1563cd1a4d"
+    },
+    {
+      "path": "assets/issues/issue-19-b/15.webp",
+      "bytes": 456414,
+      "sha256": "bcc76a09a0cb7b258095b9a3b6edae1fcc558ffa94ce80eba8d6457fec397b6c"
+    },
+    {
+      "path": "assets/issues/issue-19-b/16.webp",
+      "bytes": 476248,
+      "sha256": "9f8d06af8727783863eb09e2ac960ccc01369dd81deaf424dfa9f5add3f7effc"
+    },
+    {
+      "path": "assets/issues/issue-19-b/17.webp",
+      "bytes": 401810,
+      "sha256": "7af854bee4ef005ef5fa234c7f4b7400f00539887e4f56bf5bbc2367d2492ba4"
+    },
+    {
+      "path": "assets/issues/issue-19-b/18.webp",
+      "bytes": 350684,
+      "sha256": "4c661ef2b2a83b5594e5d8c36835d8717e547c6ecf70adef3c7daac953ee00f6"
+    },
+    {
+      "path": "assets/issues/issue-19-b/19.webp",
+      "bytes": 412578,
+      "sha256": "61b65fbf7f23c941e171b8c2e5efb8578a7219187ca8a0c93a8ffb0c89199fd6"
+    },
+    {
+      "path": "assets/issues/issue-19-b/20.webp",
+      "bytes": 461722,
+      "sha256": "2176a2463ff39d4eda6b822008c082d186e075d53489a11aaa5bb396f4060c33"
+    },
+    {
+      "path": "assets/issues/issue-19-b/21.webp",
+      "bytes": 344756,
+      "sha256": "ac7ce0e801540e62af43be0bfd93ca3d04602ca2a6891535d6079e9335f77600"
+    },
+    {
+      "path": "assets/issues/issue-19-b/22.webp",
+      "bytes": 413502,
+      "sha256": "2b1f017cc54f6409d940b706feb230859ef2e4768ad87bb82970f8517f67220e"
+    },
+    {
+      "path": "assets/issues/issue-19-b/23.webp",
+      "bytes": 451930,
+      "sha256": "65bc98121b4ec575bb687b227d9b39c8947aaf0f0e4225da5e97e1de8287035c"
+    },
+    {
+      "path": "assets/issues/issue-19-b/24.webp",
+      "bytes": 239280,
+      "sha256": "b2ea7e0e807831162e25568abbb77ff2b5c48d48e234b828f795ca3929077dfc"
+    },
+    {
+      "path": "assets/issues/issue-19-b/cover.webp",
+      "bytes": 62848,
+      "sha256": "b16d75f00e8651c616e1d6559683780766e7c1a8a065e013fcf802baa612b148"
+    },
+    {
+      "path": "assets/issues/issue-2/01.webp",
+      "bytes": 483786,
+      "sha256": "e2ccc51a988b2f9b702d29a2c20225b7a49111b9aa7d6998d31da46741e9d7e9"
+    },
+    {
+      "path": "assets/issues/issue-2/02.webp",
+      "bytes": 201954,
+      "sha256": "e8736bed2f9e069c9dd09673769700dda7f43216044073de012df0509eb5b89d"
+    },
+    {
+      "path": "assets/issues/issue-2/03.webp",
+      "bytes": 465228,
+      "sha256": "278e8f4d9afe037e431218be8ba177e323a1a9e3795fba3b5dba0701377f008d"
+    },
+    {
+      "path": "assets/issues/issue-2/04.webp",
+      "bytes": 468534,
+      "sha256": "327b1f3b0134b2b48396aec2b92c5bc0350f56409d36649f0c36d45e393a7569"
+    },
+    {
+      "path": "assets/issues/issue-2/05.webp",
+      "bytes": 522346,
+      "sha256": "5b1132cb95ddcaeb4941a5d1f0aeca14a7710c7593f7b58328fa0beeb0406929"
+    },
+    {
+      "path": "assets/issues/issue-2/06.webp",
+      "bytes": 413216,
+      "sha256": "9e942d662b1961eaeda90f11353c5619f73550fe58809826234923490067ee51"
+    },
+    {
+      "path": "assets/issues/issue-2/07.webp",
+      "bytes": 429702,
+      "sha256": "01be2edae677eafa9ad94558af42736d4399096e3f0a2117e9018e6b9ed29885"
+    },
+    {
+      "path": "assets/issues/issue-2/08.webp",
+      "bytes": 373270,
+      "sha256": "fd2b651eaab8c6b312b4b3ffa88b108a26a170353e4f8c5700bc054006c89b20"
+    },
+    {
+      "path": "assets/issues/issue-2/09.webp",
+      "bytes": 378502,
+      "sha256": "7fb2989bbf307e8cb29d47ad246497755aec7fdad2295ec50caa49499939d5a4"
+    },
+    {
+      "path": "assets/issues/issue-2/10.webp",
+      "bytes": 418130,
+      "sha256": "2145cc2d188906cf1b5251fdac2f425bf70d63ffef117af8df25eb1fe1f43d4c"
+    },
+    {
+      "path": "assets/issues/issue-2/11.webp",
+      "bytes": 444842,
+      "sha256": "ed6226a6bac5ffa44e212dca63144aaae0effbe746a41079d1d3bd5cfada844c"
+    },
+    {
+      "path": "assets/issues/issue-2/12.webp",
+      "bytes": 348532,
+      "sha256": "9f949af6a6e7795fe7243f172fa77788f82f8e7a8bef4c9dd08acd442c074429"
+    },
+    {
+      "path": "assets/issues/issue-2/13.webp",
+      "bytes": 320840,
+      "sha256": "b6d614d0423e1172dc3cb34fe330c774463111a05d329a3867d406a2e7c35cfa"
+    },
+    {
+      "path": "assets/issues/issue-2/14.webp",
+      "bytes": 351394,
+      "sha256": "5581e3a3341ad50db3a082bd5b15eb67cf56f0337e390deb92307f6c76c8d177"
+    },
+    {
+      "path": "assets/issues/issue-2/15.webp",
+      "bytes": 430794,
+      "sha256": "bbc0ba0c3022bed930cb8ea9055825f347b62a272e02124e0a55d4d68b17eff9"
+    },
+    {
+      "path": "assets/issues/issue-2/16.webp",
+      "bytes": 401830,
+      "sha256": "8fa5d2eebbbdb06a32a468e4d15655d91cec5bb91360e7c15c5944ca0f8c07e3"
+    },
+    {
+      "path": "assets/issues/issue-2/17.webp",
+      "bytes": 378322,
+      "sha256": "0d2f3d284ae199f93fda9bc2d7e81fd963d6ce67603db73206a4cba68e243b9e"
+    },
+    {
+      "path": "assets/issues/issue-2/18.webp",
+      "bytes": 378430,
+      "sha256": "f306e14d6b9a769f56cb34898e89748c81d83b80bf9fe8e261e9f16c0b9a670c"
+    },
+    {
+      "path": "assets/issues/issue-2/19.webp",
+      "bytes": 341928,
+      "sha256": "2a4aa20395bdc243eea7a124fedcf61eacdff086fda6250b3dd006401410b1df"
+    },
+    {
+      "path": "assets/issues/issue-2/20.webp",
+      "bytes": 442896,
+      "sha256": "9cd5543964a8c0f598de8ddce80de782da7de839f422ce670a3f97c5b8367948"
+    },
+    {
+      "path": "assets/issues/issue-2/21.webp",
+      "bytes": 272002,
+      "sha256": "c4adbc27505737d162bda021879ba6cc0e827893ee45474f39d748a0cf4c2db9"
+    },
+    {
+      "path": "assets/issues/issue-2/22.webp",
+      "bytes": 103560,
+      "sha256": "6a35eed32ab6b2e429feab5dc0c7a78fda8f48af824fa07b096d75670bd06388"
+    },
+    {
+      "path": "assets/issues/issue-2/cover.webp",
+      "bytes": 98236,
+      "sha256": "ddb6effd8648ded124609ccc54d613ff7cf776343d2c5d100ce31d3ee1ff3a8d"
+    },
+    {
+      "path": "assets/issues/issue-20/01.webp",
+      "bytes": 583680,
+      "sha256": "f9a461fe2dbdcb2a0aa2aac9315c7e52b9013401be92faadbfe47b00c4939aa9"
+    },
+    {
+      "path": "assets/issues/issue-20/02.webp",
+      "bytes": 289960,
+      "sha256": "815a960116012a9222b94c6872a154112c047cce97743f373911af0fcfa81ddf"
+    },
+    {
+      "path": "assets/issues/issue-20/03.webp",
+      "bytes": 413702,
+      "sha256": "69bbc8bb0a3a8664bda3c85f213b178ab03e763f36e87da14bc22a09d655fcda"
+    },
+    {
+      "path": "assets/issues/issue-20/04.webp",
+      "bytes": 407590,
+      "sha256": "c9c0b846db6219a34e849cdf1df3c0ebcc4098a78fd300a8953c058bd91e802c"
+    },
+    {
+      "path": "assets/issues/issue-20/05.webp",
+      "bytes": 415986,
+      "sha256": "ee35aabbe6936c7271bf5385148e8133390044a6eeab9e03e5aef6184de460e1"
+    },
+    {
+      "path": "assets/issues/issue-20/06.webp",
+      "bytes": 376840,
+      "sha256": "fc89ee26659049ad36add339dff856a090ecf152088f4633982da17fd9c7885a"
+    },
+    {
+      "path": "assets/issues/issue-20/07.webp",
+      "bytes": 420406,
+      "sha256": "4fb86726aa0cd40f082fe1d5e2c2489e4ab40acabadc817ac8898705236eda5e"
+    },
+    {
+      "path": "assets/issues/issue-20/08.webp",
+      "bytes": 401514,
+      "sha256": "a546cab42d08a2ecc4ce515828f61c4821827304b32874346d3a6edcca929a00"
+    },
+    {
+      "path": "assets/issues/issue-20/09.webp",
+      "bytes": 377298,
+      "sha256": "fc9aaa786ffbf88f152cb3f381a4fb0d54cfa578255adc683f33074718e7fa35"
+    },
+    {
+      "path": "assets/issues/issue-20/10.webp",
+      "bytes": 329410,
+      "sha256": "0cc055fdd4281d5b372af629fd8e62a6c624809dc85fc33faabff604e7bc592b"
+    },
+    {
+      "path": "assets/issues/issue-20/11.webp",
+      "bytes": 446562,
+      "sha256": "86a281b08648f85eb6c7fb39bc1febe6a84b7bfb6daba0c786e80b29e932b5be"
+    },
+    {
+      "path": "assets/issues/issue-20/12.webp",
+      "bytes": 451380,
+      "sha256": "3cb63fad2848b4092e6014d453a38e0fc6aadb6415f6c6cef9edc63ed56c8c77"
+    },
+    {
+      "path": "assets/issues/issue-20/13.webp",
+      "bytes": 384422,
+      "sha256": "6f148508de2ba8f6c2619cbf1e21df2e21fb50cb9a0656dbb934db7e4e981f9c"
+    },
+    {
+      "path": "assets/issues/issue-20/14.webp",
+      "bytes": 433256,
+      "sha256": "eba16cc104536471f6447810f5b6eb3eb1552d7f4e2a9987b37fa1b5e066ea60"
+    },
+    {
+      "path": "assets/issues/issue-20/15.webp",
+      "bytes": 417996,
+      "sha256": "b09426d6803de7176a6c49e8507c7d4a8c67085018f65e1862367083712ebea7"
+    },
+    {
+      "path": "assets/issues/issue-20/16.webp",
+      "bytes": 409264,
+      "sha256": "de77e14b22fcb8b97a304170b253e98024f5324f69d81bc0019b27fa844ca9aa"
+    },
+    {
+      "path": "assets/issues/issue-20/17.webp",
+      "bytes": 471072,
+      "sha256": "1632839a6932759bf2caabd4b1191ba8dbd14106ae2b914aa7f588376c855363"
+    },
+    {
+      "path": "assets/issues/issue-20/18.webp",
+      "bytes": 322436,
+      "sha256": "8151e04b3c090c735565a6b476d4633412ecc307b1322965a3a063f1a76f3dd2"
+    },
+    {
+      "path": "assets/issues/issue-20/19.webp",
+      "bytes": 419246,
+      "sha256": "c3aa8671531282df2d055f3bf7ee3fff0ebbe3f1492aae1aaa1fcd09f2c021db"
+    },
+    {
+      "path": "assets/issues/issue-20/20.webp",
+      "bytes": 385662,
+      "sha256": "f25ab5de26cd7f020b342187bb871f1f69b8874f398dad4525a070875551f6f4"
+    },
+    {
+      "path": "assets/issues/issue-20/21.webp",
+      "bytes": 430280,
+      "sha256": "e814adc4f53b8fe69e049c7119ec9d42ead4a0b3a004ebf17c9c0ec659757b9e"
+    },
+    {
+      "path": "assets/issues/issue-20/22.webp",
+      "bytes": 458406,
+      "sha256": "522ff159d0a6cb43d423e8482ee806e03e7b1337afec9589d82774db7d320517"
+    },
+    {
+      "path": "assets/issues/issue-20/23.webp",
+      "bytes": 478900,
+      "sha256": "78fc8d66f8e1493f516018a4d5f5ea03469d04a8723887bbb40317ccbaa6af2b"
+    },
+    {
+      "path": "assets/issues/issue-20/24.webp",
+      "bytes": 523352,
+      "sha256": "004c27b0f9ea02af22a6a302fd09dd8d02dd0e2afee702de91f10dd8eef9225e"
+    },
+    {
+      "path": "assets/issues/issue-20/25.webp",
+      "bytes": 499744,
+      "sha256": "a44c2ea51421758fe091ab14f0215916e4baae56feffea067e1c9958f05aea34"
+    },
+    {
+      "path": "assets/issues/issue-20/26.webp",
+      "bytes": 434030,
+      "sha256": "25d94657209870b8a7df1b0273455b629c265b2e016a729cedf0d409a249d1be"
+    },
+    {
+      "path": "assets/issues/issue-20/27.webp",
+      "bytes": 432608,
+      "sha256": "d6ba90811bca92a04577ef59b677767c3857ae8cb513fedd07095034f648d16f"
+    },
+    {
+      "path": "assets/issues/issue-20/28.webp",
+      "bytes": 283908,
+      "sha256": "19e6f992360575b6816c54a5832304ebd9425fb2293db7db2c7433e551f11773"
+    },
+    {
+      "path": "assets/issues/issue-20/cover.webp",
+      "bytes": 54692,
+      "sha256": "9096e096143c4c6a21d7fadf1c551a12524e78489d77d57ce1bc333f47aa37e4"
+    },
+    {
+      "path": "assets/issues/issue-21/01.webp",
+      "bytes": 321980,
+      "sha256": "a5f5a4a41efd9db852bc820041a10e660812d5c8073d47fc4a945e31cfda5bb5"
+    },
+    {
+      "path": "assets/issues/issue-21/02.webp",
+      "bytes": 389476,
+      "sha256": "c404fa188e8dd694ce509f676b63782670f24bdce647d78ca9914daf50a3eff7"
+    },
+    {
+      "path": "assets/issues/issue-21/03.webp",
+      "bytes": 431174,
+      "sha256": "52ce9691d957b3800af3ceee518349d58673c12a7f7d730eb79fdf25dc29dd71"
+    },
+    {
+      "path": "assets/issues/issue-21/04.webp",
+      "bytes": 426760,
+      "sha256": "9edaa443c79f50df0b8b141bc99be29804e745cf59f347008bcfefe4158208b8"
+    },
+    {
+      "path": "assets/issues/issue-21/05.webp",
+      "bytes": 376998,
+      "sha256": "b31d6191e1b8072b2498a1be645877e564e87c75b51eebd720304dac2f5b1f3f"
+    },
+    {
+      "path": "assets/issues/issue-21/06.webp",
+      "bytes": 443712,
+      "sha256": "c5da9fdcd41e531559c892882adc13996e421339d87189487bc6a80eef2f798c"
+    },
+    {
+      "path": "assets/issues/issue-21/07.webp",
+      "bytes": 443234,
+      "sha256": "94354ac9954a384c574e3cfb1ce95863e540b51d137286bdc61985600bdde4db"
+    },
+    {
+      "path": "assets/issues/issue-21/08.webp",
+      "bytes": 367140,
+      "sha256": "2062e4b06b4801ac6d416d686d9db99013fda2987421e96a74e57f38d2a0325f"
+    },
+    {
+      "path": "assets/issues/issue-21/09.webp",
+      "bytes": 366438,
+      "sha256": "1e03975053f5143ca0566c26c3e034c2e766c37b22feb8261267b66352088cf5"
+    },
+    {
+      "path": "assets/issues/issue-21/10.webp",
+      "bytes": 218000,
+      "sha256": "f600f4dcbfce30cb09614af2976f1ab1faef21fd55513901c87e1319846683cf"
+    },
+    {
+      "path": "assets/issues/issue-21/11.webp",
+      "bytes": 437632,
+      "sha256": "f7374818ca9f08e02ddd7b8acace507259b299b9667b4aada1ed2b49f9afdda7"
+    },
+    {
+      "path": "assets/issues/issue-21/12.webp",
+      "bytes": 401010,
+      "sha256": "3beecade0cc4a932dfb8a967914fc251e2bfaa9d911c38f5e5f673d3013a9b4a"
+    },
+    {
+      "path": "assets/issues/issue-21/13.webp",
+      "bytes": 331084,
+      "sha256": "8c2ca4204c2cc1a9fcb3a3a034145efb3673b8b57f4df724199cc0d3417c0483"
+    },
+    {
+      "path": "assets/issues/issue-21/14.webp",
+      "bytes": 378348,
+      "sha256": "8af50426eb0f91de4dad0f7d56ddc8ec65bd0f71e3e4004ebd865a30ba029201"
+    },
+    {
+      "path": "assets/issues/issue-21/15.webp",
+      "bytes": 391328,
+      "sha256": "972077a5f7c13a941e4a3bdc2c8587243317339886a8c6ef6aa5f637581ecf1a"
+    },
+    {
+      "path": "assets/issues/issue-21/16.webp",
+      "bytes": 362952,
+      "sha256": "6433c133e1ffab668f8ffee81e393b8a98e2dfb61a16c55fa336b9a22e1757d6"
+    },
+    {
+      "path": "assets/issues/issue-21/17.webp",
+      "bytes": 342022,
+      "sha256": "3b9615c9de4a727f0b4383b5e5acabaddc96428b215095e3c7cb88cfe2b6c483"
+    },
+    {
+      "path": "assets/issues/issue-21/18.webp",
+      "bytes": 409240,
+      "sha256": "5fbd105dd32b449c7d3966859dfc353ddf3dd09262cecd3a93e70611537a8480"
+    },
+    {
+      "path": "assets/issues/issue-21/19.webp",
+      "bytes": 393918,
+      "sha256": "1922b56559947a539c5cf2ef2aff34bd63a0ad36ee11daafec40f5d210868bb3"
+    },
+    {
+      "path": "assets/issues/issue-21/20.webp",
+      "bytes": 415630,
+      "sha256": "b80645fbc6743cd257447c13344043a88f8f2efdd6cd2846e3ae1f1df1fa4bbb"
+    },
+    {
+      "path": "assets/issues/issue-21/21.webp",
+      "bytes": 443874,
+      "sha256": "669b9afbba5e737010183027877d3d4bd32036a161c823a2361e1322fd36a2ec"
+    },
+    {
+      "path": "assets/issues/issue-21/22.webp",
+      "bytes": 390046,
+      "sha256": "707f75438011f9a4c48be0b0f06a78ebb8697954bd473ca8e0f253213f6efcc0"
+    },
+    {
+      "path": "assets/issues/issue-21/cover.webp",
+      "bytes": 68502,
+      "sha256": "70315ba26c82283b115b31663ae95a21067053cfe507e4f46a3c81eb32deda1e"
+    },
+    {
+      "path": "assets/issues/issue-22/01.webp",
+      "bytes": 205868,
+      "sha256": "7f137578feaf04b94400eeca9bcd15cbb547bdbcd357a276e32d13fdb36a63b3"
+    },
+    {
+      "path": "assets/issues/issue-22/02.webp",
+      "bytes": 204498,
+      "sha256": "257d569090a6dd82a358c11820f4407351a42509f778c5e2ab35ed31e196399c"
+    },
+    {
+      "path": "assets/issues/issue-22/03.webp",
+      "bytes": 446044,
+      "sha256": "d31f040f215f2d92d882f61aad6ff9db61a66e137dcc1aa21281c9d95d433c5b"
+    },
+    {
+      "path": "assets/issues/issue-22/04.webp",
+      "bytes": 302320,
+      "sha256": "2ce7e3544bcc797a8c909d4d2865b937abb03577a216a039791ff08a1e1e46e9"
+    },
+    {
+      "path": "assets/issues/issue-22/05.webp",
+      "bytes": 408678,
+      "sha256": "ec6d97f35d0634502fae0a8b7ab77b12d7807efe36baa1d294b2a9ffa793714b"
+    },
+    {
+      "path": "assets/issues/issue-22/06.webp",
+      "bytes": 309724,
+      "sha256": "2c65f023fef3a0deca05f488c46ee68e555595be54eee8c881ed07e85203b0ef"
+    },
+    {
+      "path": "assets/issues/issue-22/07.webp",
+      "bytes": 367442,
+      "sha256": "bce0b3283fc2df26d61d6a365211be7f5747d9ad7ed3301ac4b9737a6a5027df"
+    },
+    {
+      "path": "assets/issues/issue-22/08.webp",
+      "bytes": 368696,
+      "sha256": "0116e9ef06478bd8407057f47b112159df268e2b0c240e81bea910088bb0c443"
+    },
+    {
+      "path": "assets/issues/issue-22/09.webp",
+      "bytes": 331556,
+      "sha256": "4ea0beeed1e178b5ff0c9b6a0b0a81c9cba59dc91aa54b6368706418a519c582"
+    },
+    {
+      "path": "assets/issues/issue-22/10.webp",
+      "bytes": 394908,
+      "sha256": "08ee0ca335a6047727eb2d41ada333505a7511a23cc6b85269fabc84df6bc4c3"
+    },
+    {
+      "path": "assets/issues/issue-22/11.webp",
+      "bytes": 377776,
+      "sha256": "d7e519d6dc4513ec2c133b60eecb2a4a4205c31485a5a90377538b699671810f"
+    },
+    {
+      "path": "assets/issues/issue-22/12.webp",
+      "bytes": 439152,
+      "sha256": "5e25ee889a1a74a4d650a3debec54ff195c1dfaff15480b1f461aff4ae91d644"
+    },
+    {
+      "path": "assets/issues/issue-22/13.webp",
+      "bytes": 420140,
+      "sha256": "6d8a25978517aeaa14207817e136354a0c2cee4ce5e356f8bfc710d1386e0a00"
+    },
+    {
+      "path": "assets/issues/issue-22/14.webp",
+      "bytes": 408580,
+      "sha256": "385a3cd5802dc52cf583c07748f9209575c145f536723fae1c614a6a7081ad6f"
+    },
+    {
+      "path": "assets/issues/issue-22/15.webp",
+      "bytes": 308750,
+      "sha256": "2079665ce96d99c64b0d4fc20544506eb6e883895cdf30fca37a8e6e1a1f0157"
+    },
+    {
+      "path": "assets/issues/issue-22/16.webp",
+      "bytes": 389862,
+      "sha256": "8b913c3e2ea4c30619e414d05995002ce6da95b066e5398cd8582db9ca91bf71"
+    },
+    {
+      "path": "assets/issues/issue-22/17.webp",
+      "bytes": 352616,
+      "sha256": "bf7e7b25ca8d6cbfca5bc0bf8a0d086fbad3a1ac9d187e9d6922352f840a5af5"
+    },
+    {
+      "path": "assets/issues/issue-22/18.webp",
+      "bytes": 440248,
+      "sha256": "005d1f1e38ca35626361414a9694bd000bbaa4259e0bce2ebd2bc568b784db3d"
+    },
+    {
+      "path": "assets/issues/issue-22/19.webp",
+      "bytes": 395414,
+      "sha256": "0c9e8020f61a83171c1275862040af4e1de8f6943200e1882ef162d931b3ee14"
+    },
+    {
+      "path": "assets/issues/issue-22/20.webp",
+      "bytes": 355546,
+      "sha256": "415057929d357e571c1d167bdb479770a9796e9fcddc457ea593e6136ca696f1"
+    },
+    {
+      "path": "assets/issues/issue-22/21.webp",
+      "bytes": 432372,
+      "sha256": "7c676bd94a6bfaef16f14678987df60a9871ecd219ee51751d7b1b951f1308a6"
+    },
+    {
+      "path": "assets/issues/issue-22/22.webp",
+      "bytes": 419652,
+      "sha256": "f6166a1afd330fe52f127312555322584d0f2fd2a9b5c87de9093f3948428191"
+    },
+    {
+      "path": "assets/issues/issue-22/23.webp",
+      "bytes": 374946,
+      "sha256": "5a2a8e37a8b968cc40b9d4b827189cbfcdc3031541f4f58f22e49bc2b728048a"
+    },
+    {
+      "path": "assets/issues/issue-22/24.webp",
+      "bytes": 303230,
+      "sha256": "8983cb4424de9011538e55c68bf5e9fcd4d3a9937dcdde1c0192c65fb2f23c5f"
+    },
+    {
+      "path": "assets/issues/issue-22/cover.webp",
+      "bytes": 46594,
+      "sha256": "65a26ae2b83004e1c0ea49a8b3e8a30da745dab04078feeaa046e7fed316037f"
+    },
+    {
+      "path": "assets/issues/issue-23/01.webp",
+      "bytes": 261580,
+      "sha256": "4b74f1e948bfd66326578d5f660893a78cac3ee66757e6db7a13ee3d02d5822f"
+    },
+    {
+      "path": "assets/issues/issue-23/02.webp",
+      "bytes": 324798,
+      "sha256": "5d17a07c010e751ac70ba6b4af9f232651dc8875c93059c24c8d4bc01d072df3"
+    },
+    {
+      "path": "assets/issues/issue-23/03.webp",
+      "bytes": 335714,
+      "sha256": "c10733f29e0468ec9b57093da1bf2da61822fa9a4a3ff6bf130c8884aa6c878f"
+    },
+    {
+      "path": "assets/issues/issue-23/04.webp",
+      "bytes": 368494,
+      "sha256": "c790631c0ae01e6162dd6d77af0c36eee58f5d65954b6baa07094809975edfa2"
+    },
+    {
+      "path": "assets/issues/issue-23/05.webp",
+      "bytes": 343324,
+      "sha256": "4e7b5583b7299de37dfe296b002d6d1ef58e3b645900e1dbd9562a16f006a2e4"
+    },
+    {
+      "path": "assets/issues/issue-23/06.webp",
+      "bytes": 309362,
+      "sha256": "7fa3f618ff30c2ee148f516dd50d25241172d67c3324a4a8acb455b2bb85df26"
+    },
+    {
+      "path": "assets/issues/issue-23/07.webp",
+      "bytes": 337468,
+      "sha256": "674147094222a198310f23c6d5db89262a54c20abb910264250338b5b6322781"
+    },
+    {
+      "path": "assets/issues/issue-23/08.webp",
+      "bytes": 367324,
+      "sha256": "2ea7d3fec4a947417b7d0fc751e51013e546e90be8047d6c679ab3bf7b2f23fd"
+    },
+    {
+      "path": "assets/issues/issue-23/09.webp",
+      "bytes": 346824,
+      "sha256": "18292605dbfaac8d830c413becea923400a3da861f72c267c8309721d685c8af"
+    },
+    {
+      "path": "assets/issues/issue-23/10.webp",
+      "bytes": 328492,
+      "sha256": "21b6ea570d33811aada760e3045e9018ebe88e0adca2e20859ef2a5464294bbe"
+    },
+    {
+      "path": "assets/issues/issue-23/11.webp",
+      "bytes": 322874,
+      "sha256": "e897acebbaea4f97dd98e0e5e5c151faa1e29100ab2c139f17153552c0269306"
+    },
+    {
+      "path": "assets/issues/issue-23/12.webp",
+      "bytes": 587304,
+      "sha256": "4361022e147d82e54811fe111b9db0bf1defdd1ec208aa03880b658dd9e4fe3f"
+    },
+    {
+      "path": "assets/issues/issue-23/13.webp",
+      "bytes": 655888,
+      "sha256": "9e84aa6b891ff32cd9dfef4849f7580de901f3ca2f067f588d55e02949058785"
+    },
+    {
+      "path": "assets/issues/issue-23/14.webp",
+      "bytes": 277022,
+      "sha256": "3f3ff3dd312fec3ccc0e6b0743934d31a59bcb54fa5481562f7b8313d1c2e6bd"
+    },
+    {
+      "path": "assets/issues/issue-23/15.webp",
+      "bytes": 298638,
+      "sha256": "a882f7ae7965eb6b9f20b07c8a179e8024507e37f7d59ff9a7d6ca2fe30629e5"
+    },
+    {
+      "path": "assets/issues/issue-23/16.webp",
+      "bytes": 377472,
+      "sha256": "d353c145ae6c16fff3834f518948c74588d2937f6aa7986f25b23b1d682549e5"
+    },
+    {
+      "path": "assets/issues/issue-23/17.webp",
+      "bytes": 401418,
+      "sha256": "833721b03dadb4f034dd248e8fffa49c8a0975088095a5adf5b5c205ed30d600"
+    },
+    {
+      "path": "assets/issues/issue-23/18.webp",
+      "bytes": 307078,
+      "sha256": "af58886a0e702550b43a9ed1b867de050877b58e290fbd274dfb1074ce5eb263"
+    },
+    {
+      "path": "assets/issues/issue-23/19.webp",
+      "bytes": 208576,
+      "sha256": "7d61c0be634aefdacd85daa4aee0813b01723128db6e0b7d8780999877122db5"
+    },
+    {
+      "path": "assets/issues/issue-23/20.webp",
+      "bytes": 429198,
+      "sha256": "3bad3bbb06675378d34312d9cba107ee4c847d9cf9597fe439f731d853601f90"
+    },
+    {
+      "path": "assets/issues/issue-23/21.webp",
+      "bytes": 456840,
+      "sha256": "7d8b4e9241d29ca40e7e2403508d08948a1b8a47a9dab9bad1af9f8ce3c75707"
+    },
+    {
+      "path": "assets/issues/issue-23/22.webp",
+      "bytes": 441194,
+      "sha256": "1317e8b2cfb31815f2674c703bac30c044135364053943a1d14f5c39b5894d7c"
+    },
+    {
+      "path": "assets/issues/issue-23/23.webp",
+      "bytes": 418332,
+      "sha256": "7be39bea34cfdd295139cf154bca75f82ba5718074774b7910a76b921a9b0c79"
+    },
+    {
+      "path": "assets/issues/issue-23/24.webp",
+      "bytes": 386218,
+      "sha256": "25cf45844fa81fd8c85d3b764a798c318c06b76b3869f3c51e028d75ea4ad07e"
+    },
+    {
+      "path": "assets/issues/issue-23/cover.webp",
+      "bytes": 53686,
+      "sha256": "c7cb971de3ff9ed2631a66cacdf6fabd295a7823a351b29693fc6d5ab97e34a4"
+    },
+    {
+      "path": "assets/issues/issue-3/01.webp",
+      "bytes": 249288,
+      "sha256": "727e5e6b6657efafb5de32991257c2512fc43e6c7b323cd597e89312b77f87e4"
+    },
+    {
+      "path": "assets/issues/issue-3/02.webp",
+      "bytes": 324392,
+      "sha256": "e3a0b1148e701f8979c47f1f04d506e12ea5d64e8eac5f9b8ebff7f69364d252"
+    },
+    {
+      "path": "assets/issues/issue-3/03.webp",
+      "bytes": 380036,
+      "sha256": "37207026fa6b25e7ea9439a2d211d415b039f18dc59d1ed6e65e945a1ac525d4"
+    },
+    {
+      "path": "assets/issues/issue-3/04.webp",
+      "bytes": 291246,
+      "sha256": "0854cbd98ad281fbc2934fdfb7a6e276dec1caebf8b054a4d19c1906a7ecea91"
+    },
+    {
+      "path": "assets/issues/issue-3/05.webp",
+      "bytes": 322620,
+      "sha256": "9f6c6d30344adf104408954314d9679684e596b3975d0c0d5ad1dea48e80815e"
+    },
+    {
+      "path": "assets/issues/issue-3/06.webp",
+      "bytes": 297692,
+      "sha256": "087df3938f5f3a08f932bbc893766a4b5bf7e6ff35bb3c4975d0a345f7ffb53f"
+    },
+    {
+      "path": "assets/issues/issue-3/07.webp",
+      "bytes": 309284,
+      "sha256": "8c17241ac5c82e3b9679083d3bb0c3723d39d69898a66926500f7f4c8dea2c7b"
+    },
+    {
+      "path": "assets/issues/issue-3/08.webp",
+      "bytes": 324892,
+      "sha256": "1423a48b485524dd62ebb4ff0c5b94d92abfe340d2ef9840bbd13184634e57cb"
+    },
+    {
+      "path": "assets/issues/issue-3/09.webp",
+      "bytes": 434854,
+      "sha256": "292728f71b40f824206ea1ada7570217c6e6677cb867875c3ec70021126920a4"
+    },
+    {
+      "path": "assets/issues/issue-3/10.webp",
+      "bytes": 301648,
+      "sha256": "790556f729f20059fafa3cda0f2e82ed66972ea14f0ab2cd422c0003d4bb86de"
+    },
+    {
+      "path": "assets/issues/issue-3/11.webp",
+      "bytes": 265194,
+      "sha256": "c7413b54933e14f83dd4184310ce2b0901ee24328ebf43c538e724e479c5e9ec"
+    },
+    {
+      "path": "assets/issues/issue-3/12.webp",
+      "bytes": 352018,
+      "sha256": "ffede972426da3a46d8f320555efbb9694bfed8ec62dd0bf08cb1c7771e865fb"
+    },
+    {
+      "path": "assets/issues/issue-3/13.webp",
+      "bytes": 339654,
+      "sha256": "0c75814e0c33ad83c68c2059ee0e1b955abb85ccdf029842368cf2ec8c1e5e0e"
+    },
+    {
+      "path": "assets/issues/issue-3/14.webp",
+      "bytes": 352068,
+      "sha256": "6aa6af1f9a5ad087db50fa88f918c96c10c496b2222553c6c65e3fe48bf439f4"
+    },
+    {
+      "path": "assets/issues/issue-3/15.webp",
+      "bytes": 322512,
+      "sha256": "a4a971f5337c4c3736b6e25e9fd96482efde058b5f14b47805cb5aa9b89b482f"
+    },
+    {
+      "path": "assets/issues/issue-3/16.webp",
+      "bytes": 351450,
+      "sha256": "9cd3c9caa2d98b647d22bf9a260980ab963afdc0496812864198b3d5f512ba04"
+    },
+    {
+      "path": "assets/issues/issue-3/17.webp",
+      "bytes": 394958,
+      "sha256": "daa58157f8006c9b3627bf0a43908e954f828c3fcc3b151b65fdea7c27653287"
+    },
+    {
+      "path": "assets/issues/issue-3/18.webp",
+      "bytes": 454600,
+      "sha256": "bc31c292cb52f459ff6fd4594d0b0d252255cfe05b4f31506e7f7eca0b354d2a"
+    },
+    {
+      "path": "assets/issues/issue-3/19.webp",
+      "bytes": 268654,
+      "sha256": "ceccf1f1b405467c37390bceb17088f9bd4910e79a8ecd5c44ae92d5901883b7"
+    },
+    {
+      "path": "assets/issues/issue-3/20.webp",
+      "bytes": 300888,
+      "sha256": "c12191973176d376d54db6792d76cc5e225650cec646111aaf25dccebd04f55f"
+    },
+    {
+      "path": "assets/issues/issue-3/21.webp",
+      "bytes": 274224,
+      "sha256": "7c938d07d139f8e4f0107044958bbb1d76bf938e714fcc991b92cc13cbd80821"
+    },
+    {
+      "path": "assets/issues/issue-3/22.webp",
+      "bytes": 296398,
+      "sha256": "b541a37fc245ef7eeaebfc479ebd7560204fc3c5b3ea38bcd17118684751e3fc"
+    },
+    {
+      "path": "assets/issues/issue-3/23.webp",
+      "bytes": 314508,
+      "sha256": "2e6f990b1484fde88444a985bb25ee9a8c39ed49ab33d5f38eaa9c031f4a04b6"
+    },
+    {
+      "path": "assets/issues/issue-3/24.webp",
+      "bytes": 91152,
+      "sha256": "115d79edae7992ec14808bbc122f2a5a9141a3d087db43d88e72616c6f36f1bb"
+    },
+    {
+      "path": "assets/issues/issue-3/cover.webp",
+      "bytes": 49332,
+      "sha256": "f86626c3f221d91a2757bb17816672560cb010cc60bbe64fee0878987e1f0e43"
+    },
+    {
+      "path": "assets/issues/issue-4/01.webp",
+      "bytes": 296086,
+      "sha256": "761a3a4a8679085347eaa10c132ecf66a4133f6524222f42e0c2860f4b313006"
+    },
+    {
+      "path": "assets/issues/issue-4/02.webp",
+      "bytes": 353350,
+      "sha256": "898d59d7418c5cf6743ea7ef53a202f244bfaa77947a309d5610b5411708e573"
+    },
+    {
+      "path": "assets/issues/issue-4/03.webp",
+      "bytes": 399308,
+      "sha256": "69ad197a872612e891193330d580a9d5c397983f87bf218f03ef1b8647ce7b06"
+    },
+    {
+      "path": "assets/issues/issue-4/04.webp",
+      "bytes": 392984,
+      "sha256": "b8a3d4ed2b71ede437a33150898eb7b92da88ad2cf5adb5dad99940590534c90"
+    },
+    {
+      "path": "assets/issues/issue-4/05.webp",
+      "bytes": 437596,
+      "sha256": "0d9e976f7bbc8516f9a3c4b9ff3239e66ca3d62b0861f2ab8bb10de7de9f2681"
+    },
+    {
+      "path": "assets/issues/issue-4/06.webp",
+      "bytes": 262140,
+      "sha256": "85a207063b063fcf0696a122c11ed214a34b122bdcf43eaa92524a42cb2c6eea"
+    },
+    {
+      "path": "assets/issues/issue-4/07.webp",
+      "bytes": 344544,
+      "sha256": "cbc53ae6a1c825d59ced1744676ff754aab3eb28ca3e193c5332f48bfe49a33f"
+    },
+    {
+      "path": "assets/issues/issue-4/08.webp",
+      "bytes": 319310,
+      "sha256": "c3e9314f4db3130ffa0665e1122a266310f1a7b723314e66064af1263b6d6af6"
+    },
+    {
+      "path": "assets/issues/issue-4/09.webp",
+      "bytes": 319762,
+      "sha256": "13e11b06f49cfd0076c305dcdbc367829daeae555bcd1fb96868ace230105989"
+    },
+    {
+      "path": "assets/issues/issue-4/10.webp",
+      "bytes": 424936,
+      "sha256": "425f1bbb7bcaa2619c5e2478ceefe27116a163f75b651018ef3e937f26a017ae"
+    },
+    {
+      "path": "assets/issues/issue-4/11.webp",
+      "bytes": 428290,
+      "sha256": "dce53c852f4aac82b7d347d42086db0e78a6bc7702547878726388890d10d317"
+    },
+    {
+      "path": "assets/issues/issue-4/12.webp",
+      "bytes": 324276,
+      "sha256": "ca3c2de790d8309641082bf3c3674629b8d27c60ffe99d8baa27bec662df3635"
+    },
+    {
+      "path": "assets/issues/issue-4/13.webp",
+      "bytes": 379240,
+      "sha256": "df01e9583565873e57ba7543f5e58d2a1ba484af15702b9a4167154a636ed778"
+    },
+    {
+      "path": "assets/issues/issue-4/14.webp",
+      "bytes": 427646,
+      "sha256": "dcee5b88a6b7f5f7cabd890701c3d919c573ce4d2306b07be3e44b2f3d19785a"
+    },
+    {
+      "path": "assets/issues/issue-4/15.webp",
+      "bytes": 341154,
+      "sha256": "9d742e381b060efd43c30adfdb46e22cd9f4172ddb32a867f5085dc0fa2e2e86"
+    },
+    {
+      "path": "assets/issues/issue-4/16.webp",
+      "bytes": 392926,
+      "sha256": "b11005ec892ee1b138a6bf657ee10d2216c556d443a95e193acfc3c31ae2abfa"
+    },
+    {
+      "path": "assets/issues/issue-4/17.webp",
+      "bytes": 253342,
+      "sha256": "49ab3ecdb83394abe75b925b271cc8784cab3a820383e80a9048f602416740a1"
+    },
+    {
+      "path": "assets/issues/issue-4/18.webp",
+      "bytes": 340134,
+      "sha256": "a9db68072ef70a2a3f8e46b770a3863fdfe638b2b2d1fd16968b8e271764a836"
+    },
+    {
+      "path": "assets/issues/issue-4/19.webp",
+      "bytes": 424412,
+      "sha256": "00b1ef1c766853b34029036ac0a2a9b29e308e88b9e4c78a7ef795c43a7984b4"
+    },
+    {
+      "path": "assets/issues/issue-4/20.webp",
+      "bytes": 440308,
+      "sha256": "d369541359a664c1eab1c4b3748e85cf09e4eecb57c1a48879bbcbdf9c45467c"
+    },
+    {
+      "path": "assets/issues/issue-4/21.webp",
+      "bytes": 124492,
+      "sha256": "e62b073bd7ee47074521faa02f1ba418d5465c6cecf9e1bddc0cd851165e0a52"
+    },
+    {
+      "path": "assets/issues/issue-4/22.webp",
+      "bytes": 342536,
+      "sha256": "1f99707b5dca4c97ba7876fcd910320e797647a1effba451f9abb97fe52a66c6"
+    },
+    {
+      "path": "assets/issues/issue-4/23.webp",
+      "bytes": 261208,
+      "sha256": "bc4235de660540a0e1e70e49e0593d4b9d97e13d1253be3b9713291395db1c38"
+    },
+    {
+      "path": "assets/issues/issue-4/24.webp",
+      "bytes": 319630,
+      "sha256": "5e10fd3f3be00bde72a5e04a51afbe12c709551968cba4d003ffa94778af8d8c"
+    },
+    {
+      "path": "assets/issues/issue-4/25.webp",
+      "bytes": 382524,
+      "sha256": "996602647c6df6c81f3181f5d46fe9cd170a3e0ac339b997c53112625b2167fb"
+    },
+    {
+      "path": "assets/issues/issue-4/26.webp",
+      "bytes": 401606,
+      "sha256": "48c3032f00cd562df9fedde2dfff04419940572b55de544d10bef82263bb92e2"
+    },
+    {
+      "path": "assets/issues/issue-4/27.webp",
+      "bytes": 153628,
+      "sha256": "fc697826336d1e27332888b265eb301b41929ee24795c7d51a8214a1e8f5fa95"
+    },
+    {
+      "path": "assets/issues/issue-4/28.webp",
+      "bytes": 107264,
+      "sha256": "265262a4db5176c6b41834e16ceceb94090eb215b51f253caa44c99819b5a97f"
+    },
+    {
+      "path": "assets/issues/issue-4/cover.webp",
+      "bytes": 59124,
+      "sha256": "c3a17396c5384abea070462dc0ae4c4b771feba912310a6890b41af19cb737f8"
+    }
+  ]
+}
